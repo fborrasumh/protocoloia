@@ -1,0 +1,68 @@
+{
+  "slug": "protocoloia",
+  "name": "ProtocoloIA",
+  "version": "2.0.0",
+  "tagline": "Taller interactivo para construir y defender tu protocolo",
+  "eyebrow": "Taller de protocolos · Trabajo Terminal de Grado",
+  "h1": "Construye un protocolo *que puedas defender*",
+  "lede": "Escribe tu protocolo sección a sección, resuelve la muestra, el cronograma y la bibliografía en laboratorios interactivos y ensaya la defensa ante un comité simulado. Las decisiones son tuyas.",
+  "logo_icon": "doc",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "i18n": {
+    "en": {
+      "title": "ProtocoloIA · Interactive workshop to build and defend your protocol",
+      "eyebrow": "Protocol workshop · Undergraduate final project",
+      "h1": "Build a protocol *you can defend*",
+      "lede": "Write your protocol section by section, work out the sample, schedule and references in interactive labs, and rehearse the defence before a simulated committee. The decisions are yours."
+    },
+    "pt": {
+      "title": "ProtocoloIA · Oficina interativa para construir e defender o seu protocolo",
+      "eyebrow": "Oficina de protocolos · Trabalho final de curso",
+      "h1": "Construa um protocolo *que possa defender*",
+      "lede": "Escreva o seu protocolo secção a secção, resolva a amostra, o cronograma e a bibliografia em laboratórios interativos e ensaie a defesa perante um comité simulado. As decisões são suas."
+    }
+  },
+  "authors": [
+    {
+      "name": "Araceli Romero Romero",
+      "given": "Araceli",
+      "family": "Romero Romero",
+      "orcid": "0000-0002-0328-0525",
+      "affiliation": "Universidad Autónoma del Estado de México"
+    },
+    {
+      "name": "Fernando Borrás Rocher",
+      "given": "Fernando",
+      "family": "Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "idea_credit": "A partir de ProtocoloIA 1.0, de Araceli Romero Romero, y de la guía de Proyecto Terminal que aportó.",
+  "app_js": [
+    "curriculum.js",
+    "nucleo.js",
+    "app.js"
+  ],
+  "catalog": {
+    "cat": "doc",
+    "icon": "ti-file-check",
+    "sub_es": "Taller de protocolos de Trabajo Terminal",
+    "desc_es": "Construye el protocolo sección a sección, con laboratorios de variables, muestra, Gantt y bibliografía, mapa de coherencia, práctica con protocolos con errores y simulacro de comité.",
+    "sub_en": "Final-project protocol workshop",
+    "desc_en": "Build the protocol section by section, with labs for variables, sample, Gantt and references, a coherence map, practice with flawed protocols and a simulated committee.",
+    "tit_es": "Todas las titulaciones",
+    "comp_es": "Metodología de la investigación · Escritura académica · Defensa oral",
+    "tit_en": "All degrees",
+    "comp_en": "Research methods · Academic writing · Oral defence"
+  },
+  "connect_extra": [
+    "https://api.crossref.org"
+  ]
+}
