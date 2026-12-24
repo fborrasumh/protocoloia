@@ -4,6 +4,8 @@ Taller interactivo para construir y defender tu protocolo. Aplicación web de un
 
 **Usar la app:** https://fborrasumh.github.io/protocoloia/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610257.svg)](https://doi.org/10.5281/zenodo.25610257)
+
 **Idiomas:** español (por defecto), inglés, portugués; selector en la barra superior (o `?lang=en` / `?lang=pt` en la URL).
 
 ## Qué hace
@@ -48,7 +50,7 @@ ORCID: Araceli Romero Romero [0000-0002-0328-0525](https://orcid.org/0000-0002-0
 
 ## Cómo citar
 
-Romero Romero, A. y Borrás Rocher, F. (2026). *ProtocoloIA* (v2.0.0) [Software]. (DOI en trámite)
+Romero Romero, A. y Borrás Rocher, F. (2026). *ProtocoloIA* (v2.0.0) [Software]. DOI: [10.5281/zenodo.25610257](https://doi.org/10.5281/zenodo.25610257)
 
 ## Licencia
 
